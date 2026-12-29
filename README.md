@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Ankit Mishra 👋
 
-<!--
-**techAnkit08/techAnkit08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm interested in Data Analytics, Data Science, Artificial Intelligence and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing Bachelor of Computer Applications (BCA)
+- 🐍 Learning Python and programming
+- 📊 Exploring data analytics and visualization
+- 💡 Interested in technology, business and problem-solving
+- 🚀 Building practical projects and learning continuously
+
+### Areas of Interest
+- Data Analytics
+- Data Science
+- Artificial Intelligence
+- Business Intelligence
+
+### Current Focus
+Strengthening my technical skills and building practical projects to solve real-world problems.
+
+### Connect with me
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ankit-mishra-986406459/)
+
